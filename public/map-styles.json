@@ -1,0 +1,60 @@
+{
+  "styles": {
+    "gsi-vector": {
+      "id": "gsi-vector",
+      "name": "国土地理院ベクタ地図",
+      "url": "/std.json"
+    },
+    "gsi-photo": {
+      "id": "gsi-photo",
+      "name": "航空写真",
+      "style": {
+        "version": 8,
+        "glyphs": "https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf",
+        "sprite": "https://gsi-cyberjapan.github.io/optimal_bvmap/sprite/std",
+        "sources": {
+          "gsi-photo": {
+            "type": "raster",
+            "tiles": [
+              "https://cyberjapandata.gsi.go.jp/xyz/seamlessphoto/{z}/{x}/{y}.jpg"
+            ],
+            "tileSize": 256,
+            "attribution": "© <a href=\"https://www.gsi.go.jp/\">国土地理院</a>"
+          }
+        },
+        "layers": [
+          {
+            "id": "gsi-photo-layer",
+            "type": "raster",
+            "source": "gsi-photo"
+          }
+        ]
+      }
+    },
+    "osm-japan": {
+      "id": "osm-japan",
+      "name": "OpenStreetMap Japan",
+      "url": "https://tile.openstreetmap.jp/styles/osm-bright-ja/style.json"
+    },
+    "no-background": {
+      "id": "no-background",
+      "name": "背景なし",
+      "style": {
+        "version": 8,
+        "glyphs": "https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf",
+        "sprite": "https://gsi-cyberjapan.github.io/optimal_bvmap/sprite/std",
+        "sources": {},
+        "layers": [
+          {
+            "id": "background",
+            "type": "background",
+            "paint": {
+              "background-color": "rgba(255,255,255,0.05)"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "defaultStyle": "国土地理院ベクタ地図"
+}

@@ -1,0 +1,254 @@
+{
+  "overlayLayers": {
+    "flood-hazard": {
+      "id": "flood-hazard",
+      "name": "洪水浸水想定区域（想定最大規模）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_shinsuishin_data/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/shinsui_legend3.png"
+
+        }
+        
+        
+        
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    },
+
+        "floodkeizoku-hazard": {
+      "id": "floodkeizoku-hazard",
+      "name": "浸水継続時間（想定最大規模）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_keizoku_data/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/shinsui_legend_l2_keizoku.png"
+        }
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    },
+
+       "kaokutoukai-hazard": {
+      "id": "kaokutoukai-hazard",
+      "name": "家屋倒壊等氾濫想定区域（氾濫流）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_kaokutoukai_hanran_data/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/kaokutoukai_hanran.png"
+        },
+        "maxZoom": 17
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    },
+
+     "kaokutoukaikakgan-hazard": {
+      "id": "kaokutoukaikagan-hazard",
+      "name": "家屋倒壊等氾濫想定区域（河岸侵食）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/01_flood_l2_kaokutoukai_kagan_data/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/kaokutoukai_kagan.png"
+        },
+        "maxZoom": 17
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    },
+
+
+    
+     "naisui-hazard": {
+      "id": "naisui-hazard",
+      "name": "内水（雨水出水）浸水想定区域",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/02_naisui_data/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/naisui_legend.png"
+        },
+        "maxZoom": 17
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    },
+
+    
+    
+     "takasio-hazard": {
+      "id": "takasio-hazard",
+      "name": "高潮浸水想定区域",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/03_hightide_l2_shinsuishin_data/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/shinsui_legend3.png"
+        },
+        "maxZoom": 17
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    },
+
+    
+    "landslide-hazard": {
+      "id": "landslide-hazard",
+      "name": "土砂災害警戒区域（土石流）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/05_dosekiryukeikaikuiki/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/keikai_dosekiryu.png"
+        }
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.6
+        }
+      },
+      "defaultVisible": false
+    },
+    "kyuukeisya-hazard": {
+      "id": "kyuukeisya-hazard",
+      "name": "土砂災害警戒区域（急傾斜地の崩壊）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/05_kyukeishakeikaikuiki/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/keikai_kyukeisya.png"
+        }
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.6
+        }
+      },
+      "defaultVisible": false
+    } ,
+    "jisuberi-hazard": {
+      "id": "jisuberi-hazard",
+      "name": "土砂災害警戒区域（地すべり）",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/05_jisuberikeikaikuiki/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/keikai_jisuberi.png"
+        }
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.6
+        }
+      },
+      "defaultVisible": false
+    }
+    ,
+    "nadare-hazard": {
+      "id": "nadare-hazard",
+      "name": "雪崩危険個所",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://disaportaldata.gsi.go.jp/raster/05_nadarekikenkasyo/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": {
+          "legendImage": "https://disaportal.gsi.go.jp/hazardmapportal/hazardmap/copyright/img/dosha_kiken.png"
+        }
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.6
+        }
+      },
+      "defaultVisible": false
+    }
+  }
+}

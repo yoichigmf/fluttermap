@@ -1,0 +1,152 @@
+{
+  "overlayLayers": {
+    
+      
+  "1987_1990": {
+      "id": "1987_1990",
+      "name": "1987-1990年写真",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://cyberjapandata.gsi.go.jp/xyz/gazo4/{z}/{x}/{y}.jpg"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": 
+          {
+            "html": "<a href=\"https://www.gsi.go.jp/johofukyu/kani_ortho_1.html\" target=\"_blank\" rel=\"noopener noreferrer\">1987-1990撮影 国土画像情報国土地理院</a>"
+           
+          }
+         
+      
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    }
+    ,
+  "1984_1986": {
+      "id": "1984_1986",
+      "name": "1984-1986年写真",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://cyberjapandata.gsi.go.jp/xyz/gazo3/{z}/{x}/{y}.jpg"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": 
+          {
+            "html": "<a href=\"https://www.gsi.go.jp/johofukyu/kani_ortho_1.html\" target=\"_blank\" rel=\"noopener noreferrer\">1984-1986撮影 国土画像情報国土地理院</a>"
+           
+          }
+         
+      
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    }
+
+      ,
+  "1979_1983": {
+      "id": "1979_1983",
+      "name": "1979-1983年写真",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://cyberjapandata.gsi.go.jp/xyz/gazo2/{z}/{x}/{y}.jpg"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": 
+          {
+            "html": "<a href=\"https://www.gsi.go.jp/johofukyu/kani_ortho_1.html\" target=\"_blank\" rel=\"noopener noreferrer\">1979-1983撮影 国土画像情報国土地理院</a>"
+           
+          }
+         
+      
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    }
+
+      ,
+  "1974_1978": {
+      "id": "1974_1978",
+      "name": "1974-1978  年写真",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://cyberjapandata.gsi.go.jp/xyz/gazo1/{z}/{x}/{y}.jpg"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": 
+          {
+            "html": "<a href=\"https://www.gsi.go.jp/johofukyu/kani_ortho_1.html\" target=\"_blank\" rel=\"noopener noreferrer\">1974-1978撮影 国土画像情報国土地理院</a>"
+           
+          }
+         
+      
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    }
+
+
+         ,
+  "1961_1969": {
+      "id": "1961_1969",
+      "name": "1961-1969年写真",
+      "type": "raster",
+      "source": {
+        "type": "raster",
+        "tiles": [
+          "https://cyberjapandata.gsi.go.jp/xyz/ort_old10/{z}/{x}/{y}.png"
+        ],
+        "tileSize": 256,
+        "attribution": "© 国土地理院",
+        "legenditems": 
+          {
+            "html": "<a href=\"https://www.gsi.go.jp/johofukyu/kani_ortho_1.html\" target=\"_blank\" rel=\"noopener noreferrer\">1961-1969撮影 国土画像情報国土地理院</a>"
+           
+          }
+         
+      
+      },
+      "layer": {
+        "type": "raster",
+        "paint": {
+          "raster-opacity": 0.7
+        }
+      },
+      "defaultVisible": false
+    }
+
+
+    
+  }
+}

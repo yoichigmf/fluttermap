@@ -1,0 +1,22 @@
+{
+  "layercatalogfiles": {
+    "disaster-map": {
+      "id": "disaster-map",
+      "name": "ハザードマップ",
+      "file": "public/disaster-map.json"  
+    },
+  
+    "pastphoto-map": {
+      "id": "pastphoto-map",
+      "name": "過去の写真",
+      "file": "public/pastphoto-map.json"
+    },
+
+    "basemap": {
+      "id": "basemap",
+      "name": "地理院最適化ベクタタイル",
+      "file": "public/overlay-layers.json"  ,
+      "format":"pmtiles"
+    }
+  }
+}

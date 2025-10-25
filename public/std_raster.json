@@ -1,0 +1,25 @@
+{
+	"version": 8,
+	"name": "gsi-standard",
+	"glyphs": "https://gsi-cyberjapan.github.io/optimal_bvmap/glyphs/{fontstack}/{range}.pbf",
+	"sprite": "https://gsi-cyberjapan.github.io/optimal_bvmap/sprite/std",
+	"sources": {
+		"gsi-standard": {
+			"type": "raster",
+			"tiles": [
+				"https://cyberjapandata.gsi.go.jp/xyz/std/{z}/{x}/{y}.png"
+			],
+			"tileSize": 256,
+			"minzoom": 4,
+			"maxzoom": 18,
+			"attribution": "国土地理院標準地図"
+		}
+	},
+	"layers": [
+		{
+			"id": "gsi-standard-layer",
+			"type": "raster",
+			"source": "gsi-standard"
+		}
+	]
+}
